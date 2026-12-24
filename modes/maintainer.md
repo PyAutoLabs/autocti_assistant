@@ -44,7 +44,7 @@ it grades, so it must not be reimplemented anywhere else. Two triggers feed that
   the workspace/howtolens notebooks and the API baseline — invokes `wiki-currency.yml` via
   `uses:`, passing the new `stack_version` and `assistant_ref: main`. It installs that exact
   stack and runs all four checks. On drift the reusable workflow fails; PyAutoHands's
-  dependent `if: failure()` job downloads the `wiki-drift-report` artifact and opens a "wiki
+  dependent `if: failure()` job downloads the `wiki-drift-report-autocti` artifact and opens a "wiki
   drift" issue against this repo. **PyAutoHands only orchestrates and reports — it holds no
   copy of the rules.** (If releases ever move off PyAutoHands, the `repository_dispatch`/
   `workflow_call` trigger moves to whatever cuts the release; this workflow is unchanged.)

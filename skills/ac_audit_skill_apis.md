@@ -145,7 +145,7 @@ pin is exactly right.
 ## Diagnosing a red run in CI
 
 The workflow redirects every check into `drift-report.md`, so the job log never
-names the failure — read the job summary or the `wiki-drift-report` artifact. The
+names the failure — read the job summary or the `wiki-drift-report-autocti` artifact. The
 report header records what was actually installed, including each source tree's
 short SHA, so a red is diagnosable after the fact without reproducing the run.
 
